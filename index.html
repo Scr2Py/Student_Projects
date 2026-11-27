@@ -6,11 +6,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Student Gallery | Advan</title>
+  <title>Student Work Gallery | Advan</title>
 
   <style>
 
-    /* Basic Settings */
+    /* =========================
+       BASIC SETTINGS
+    ========================= */
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
@@ -18,50 +25,168 @@
       color: #143D2B;
     }
 
-    /* Header */
+    /* =========================
+       HEADER
+    ========================= */
+
     header {
       background-color: #143D2B;
       color: white;
       text-align: center;
-      padding: 40px 20px;
+      padding: 55px 20px;
     }
 
     header h1 {
       margin: 0;
       font-size: 32px;
+      letter-spacing: 1px;
     }
 
     header p {
-      margin-top: 12px;
-      font-size: 16px;
+      margin: 15px 0 0;
+      line-height: 1.8;
+      color: #DCEBDD;
+      font-size: 15px;
     }
-body {
-  font-family: Arial, sans-serif;
-  margin: 20px;
-}
 
-.container {
-  display: flex;
-  background-color:#143D2B;
-  padding: 10px;
-}
+    /* =========================
+       MAIN CONTENT
+    ========================= */
 
-.container div {
-  background-color: #f1f1f1;
-  margin: 10px;
-  padding: 20px;
-  font-size: 18px;
-}
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
 
-.more {
-  display: none;
-}
+    .intro {
+      text-align: center;
+      margin-bottom: 35px;
+      line-height: 1.7;
+      color: #52675A;
+    }
 
-button {
-  margin-top: 10px;
-  padding: 8px 16px;
-  cursor: pointer;
-}
+    /* =========================
+       PROJECT SECTION
+    ========================= */
+
+    .project {
+      background-color: white;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(20, 61, 43, 0.07);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .project:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 18px rgba(20, 61, 43, 0.12);
+    }
+
+    .project h3 {
+      margin: 0;
+      font-size: 21px;
+      color: #143D2B;
+    }
+
+    .project > p {
+      color: #647568;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    /* =========================
+       PROJECT DETAILS
+    ========================= */
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background-color: #F5F8F1;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .container img {
+      width: 140px;
+      height: 110px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .container h4 {
+      margin: 0 0 8px;
+      color: #143D2B;
+    }
+
+    .container p {
+      margin: 0;
+      font-size: 14px;
+      color: #647568;
+      line-height: 1.6;
+    }
+
+    /* =========================
+       READ MORE
+    ========================= */
+
+    .more {
+      display: none;
+      margin-top: 15px;
+    }
+
+    button {
+      background-color: #51B45B;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #3C9647;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #143D2B;
+      color: white;
+      font-size: 13px;
+    }
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 600px) {
+
+      header h1 {
+        font-size: 25px;
+      }
+
+      .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .container img {
+        width: 100%;
+        height: auto;
+      }
+
+    }
 
   </style>
 
@@ -69,102 +194,183 @@ button {
 
 <body>
 
+  <!-- HEADER -->
+
   <header>
     <h1>生徒作品ギャラリー</h1>
-    <p>子どもたちのアイデアが、作品になる。<br>[A collection of student projects created with KOOV, Scratch, Minecraft, Python, and JavaScript.]</p>
+
+    <p>
+      子どもたちのアイデアが、作品になる。<br>
+      A collection of student projects created with
+      KOOV, Scratch, Minecraft, Python, and JavaScript.
+    </p>
   </header>
 
-<!-- SCRATCH -->
 
-<div class="project">
+  <main>
 
-  <h3>Scratch</h3>
+    <p class="intro">
+      Discover what our students create, explore and learn!
+    </p>
 
-  <p>
-    Discover our students' Scratch projects
-    <span class="dots">...</span>
-  </p>
 
-  <div class="more">
+    <!-- SCRATCH -->
 
-    <div class="container">
-      <div>
-        <img src="https://www.w3schools.com/html/img_girl.jpg"
-             alt="Scratch project"
-             width="125">
+    <div class="project">
+
+      <h3>Scratch</h3>
+
+      <p>
+        Games, animations and creative stories.
+      </p>
+
+      <p>
+        Discover our students' Scratch projects
+        <span class="dots">...</span>
+      </p>
+
+      <div class="more">
+
+        <div class="container">
+
+          <img
+            src="https://www.w3schools.com/html/img_girl.jpg"
+            alt="Scratch student project">
+
+          <div>
+            <h4>Student Game</h4>
+            <p>
+              Created with Scratch.<br>
+              A fun interactive game designed by our student.
+            </p>
+          </div>
+
+        </div>
+
       </div>
 
-      <div>
-        Student Game
-        <p>Created with Scratch.</p>
-      </div>
+      <button onclick="myFunction(this)">Read more</button>
+
     </div>
 
-  </div>
 
-  <button onclick="myFunction(this)">Read more</button>
+    <!-- PYTHON -->
 
-</div>
+    <div class="project">
 
+      <h3>Python</h3>
 
-<!-- PYTHON -->
+      <p>
+        Game development and creative coding.
+      </p>
 
-<div class="project">
+      <p>
+        Discover our students' Python projects
+        <span class="dots">...</span>
+      </p>
 
-  <h3>Python</h3>
+      <div class="more">
 
-  <p>
-    Discover our students' Python projects
-    <span class="dots">...</span>
-  </p>
+        <div class="container">
 
-  <div class="more">
+          <img
+            src="https://www.w3schools.com/html/img_girl.jpg"
+            alt="Python Block Breaker game">
 
-    <div class="container">
-      <div>
-        <img src="https://www.w3schools.com/html/img_girl.jpg"
-             alt="Python project"
-             width="125">
+          <div>
+            <h4>Block Breaker</h4>
+            <p>
+              Created with Python.<br>
+              A student-developed arcade game.
+            </p>
+          </div>
+
+        </div>
+
       </div>
 
-      <div>
-        Block Breaker
-        <p>Created with Python.</p>
-      </div>
+      <button onclick="myFunction(this)">Read more</button>
+
     </div>
 
-  </div>
 
-  <button onclick="myFunction(this)">Read more</button>
+    <!-- MINECRAFT -->
 
-</div>
+    <div class="project">
+
+      <h3>Minecraft</h3>
+
+      <p>
+        Building, English and programming.
+      </p>
+
+      <p>
+        Discover our students' Minecraft projects
+        <span class="dots">...</span>
+      </p>
+
+      <div class="more">
+
+        <div class="container">
+
+          <img
+            src="https://www.w3schools.com/html/img_girl.jpg"
+            alt="Minecraft student project">
+
+          <div>
+            <h4>Creative World</h4>
+            <p>
+              Created with Minecraft Education.<br>
+              Building and exploring new ideas.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <button onclick="myFunction(this)">Read more</button>
+
+    </div>
 
 
-<script>
+  </main>
 
-function myFunction(btn) {
 
-  const project = btn.parentElement;
-  const dots = project.querySelector(".dots");
-  const more = project.querySelector(".more");
+  <!-- FOOTER -->
 
-  if (more.style.display === "block") {
+  <footer>
+    © Advan School | Student Work Gallery
+  </footer>
 
-    more.style.display = "none";
-    dots.style.display = "inline";
-    btn.innerHTML = "Read more";
 
-  } else {
+  <!-- JAVASCRIPT -->
 
-    more.style.display = "block";
-    dots.style.display = "none";
-    btn.innerHTML = "Read less";
+  <script>
 
-  }
+    function myFunction(btn) {
 
-}
+      const project = btn.parentElement;
+      const dots = project.querySelector(".dots");
+      const more = project.querySelector(".more");
 
-</script>
+      if (more.style.display === "block") {
+
+        more.style.display = "none";
+        dots.style.display = "inline";
+        btn.innerHTML = "Read more";
+
+      } else {
+
+        more.style.display = "block";
+        dots.style.display = "none";
+        btn.innerHTML = "Read less";
+
+      }
+
+    }
+
+  </script>
 
 </body>
 
