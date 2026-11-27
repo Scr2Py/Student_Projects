@@ -35,6 +35,33 @@
       margin-top: 12px;
       font-size: 16px;
     }
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.container {
+  display: flex;
+  background-color: DodgerBlue;
+  padding: 10px;
+}
+
+.container div {
+  background-color: #f1f1f1;
+  margin: 10px;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.more {
+  display: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
 
   </style>
 
@@ -46,6 +73,98 @@
     <h1>生徒作品ギャラリー</h1>
     <p>子どもたちのアイデアが、作品になる。<br>[A collection of student projects created with KOOV, Scratch, Minecraft, Python, and JavaScript.]</p>
   </header>
+
+<!-- SCRATCH -->
+
+<div class="project">
+
+  <h3>Scratch</h3>
+
+  <p>
+    Discover our students' Scratch projects
+    <span class="dots">...</span>
+  </p>
+
+  <div class="more">
+
+    <div class="container">
+      <div>
+        <img src="https://www.w3schools.com/html/img_girl.jpg"
+             alt="Scratch project"
+             width="125">
+      </div>
+
+      <div>
+        Student Game
+        <p>Created with Scratch.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button onclick="myFunction(this)">Read more</button>
+
+</div>
+
+
+<!-- PYTHON -->
+
+<div class="project">
+
+  <h3>Python</h3>
+
+  <p>
+    Discover our students' Python projects
+    <span class="dots">...</span>
+  </p>
+
+  <div class="more">
+
+    <div class="container">
+      <div>
+        <img src="https://www.w3schools.com/html/img_girl.jpg"
+             alt="Python project"
+             width="125">
+      </div>
+
+      <div>
+        Block Breaker
+        <p>Created with Python.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button onclick="myFunction(this)">Read more</button>
+
+</div>
+
+
+<script>
+
+function myFunction(btn) {
+
+  const project = btn.parentElement;
+  const dots = project.querySelector(".dots");
+  const more = project.querySelector(".more");
+
+  if (more.style.display === "block") {
+
+    more.style.display = "none";
+    dots.style.display = "inline";
+    btn.innerHTML = "Read more";
+
+  } else {
+
+    more.style.display = "block";
+    dots.style.display = "none";
+    btn.innerHTML = "Read less";
+
+  }
+
+}
+
+</script>
 
 </body>
 
