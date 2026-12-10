@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student projects at Advan Computer School.">
+  <title>Minecraft Projects | Advan Computer School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span><span>ADVAN <small>COMPUTER SCHOOL</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../index.html#latest">Latest projects</a>
+      <a class="nav-cta" href="../index.html#about">About Advan</a>
+    </nav>
+  </header>
+  <main>
+    <section class="category-hero minecraft-hero">
+      <a class="back-link" href="../index.html#categories">← All categories</a>
+      <p class="eyebrow">02 / CREATIVE WORLDS</p>
+      <div class="category-hero-row"><div><h1>Minecraft<span>.</span></h1><p>Build, explore and bring new worlds to life. Discover creative builds, challenges and coding projects made in Minecraft Education.</p></div><div class="category-hero-icon">🟩</div></div>
+      <div class="hero-bottom"><span>STUDENT PROJECT GALLERY</span><span>ADVAN COMPUTER SCHOOL</span></div>
+    </section>
+    <section class="section category-project-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE IN OUR CLASSROOM</p><h2>Minecraft projects<span>.</span></h2></div>
+        <span class="project-count" id="project-count"></span>
+      </div>
+      <div class="project-grid" id="category-projects" data-category="minecraft"></div>
+      <p class="empty-state" id="empty-state" hidden>New projects are coming soon. Please check back!</p>
+    </section>
+    <section class="other-categories"><p class="eyebrow">KEEP EXPLORING</p><a href="../index.html#categories">Discover all categories ↗</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="../index.html"><span class="brand-mark">A</span><span>ADVAN <small>COMPUTER SCHOOL</small></span></a><span>STUDENT PROJECT GALLERY</span><span>© <span id="year"></span> ADVAN</span></footer>
+  <script src="../js/projects.js"></script>
+  <script src="../js/gallery.js"></script>
+</body>
+</html>
